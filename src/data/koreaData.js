@@ -16,6 +16,7 @@ export const navItems = [
   { id: 'food', label: 'Kuchnia', href: '#food' },
   { id: 'facts', label: 'Ciekawostki', href: '#facts' },
   { id: 'gallery', label: 'Galeria', href: '#gallery' },
+  { id: 'quiz', label: 'Quiz', href: '#quiz' },
 ]
 
 export const placesData = [
@@ -106,4 +107,41 @@ export const galleryData = [
   { id: 3, src: plazaImg, alt: 'Plaża w Pusan' },
   { id: 4, src: nocImg, alt: 'Seul w nocy' },
   { id: 5, src: flagaImg, alt: 'Flagi Korei Południowej' },
+]
+
+export const quizQuestions = [
+  {
+    id: 1,
+    question: 'Którą z tych atrakcji odwiedzisz w stolicy Korei Południowej – Seulu?',
+    options: [
+      'Świątynię Haedong Yonggungsa',
+      'Wioskę Bukchon Hanok i wieżę N Seoul Tower',
+      'Wulkaniczny krater na wyspie Jeju',
+    ],
+    correctIndex: 1,
+  },
+  {
+    id: 2,
+    question: 'Co jest podstawą koreańskiej diety przygotowywaną z fermentowanej kapusty pekińskiej?',
+    options: ['Bibimbap', 'Korean BBQ', 'Kimchi'],
+    correctIndex: 2,
+  },
+  {
+    id: 3,
+    question: 'Jaki procent powierzchni Korei Południowej zajmują góry?',
+    options: ['Około 30%', 'Około 50%', 'Aż 70%'],
+    correctIndex: 2,
+  },
+  {
+    id: 4,
+    question: 'O co Koreańczycy często pytają zamiast znaku zodiaku, aby określić czyjś temperament?',
+    options: ['O grupę krwi', 'O ulubiony kolor', 'O godzinę urodzenia'],
+    correctIndex: 0,
+  },
+  {
+    id: 5,
+    question: 'Co oznacza popularne koreańskie określenie „Ppalli-ppalli”?',
+    options: ['Smacznego!', 'Szybko, szybko!', 'Do zobaczenia!'],
+    correctIndex: 1,
+  },
 ]
